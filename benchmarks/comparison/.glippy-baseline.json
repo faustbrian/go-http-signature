@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "call-without-context",
+      "path": "comparison_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "fe7628488ec29c59042f16c993163b44134e39e6f0ce20ded8ec3a9ae7c11733",
+      "count": 1
+    }
+  ]
+}

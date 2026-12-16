@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "call-without-context",
+      "path": "corpus_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "51a1245576b72d755f5c792063f2718b9cdc6f094c87e06705761d743aa556d2",
+      "count": 1
+    }
+  ]
+}
