@@ -37,6 +37,13 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "body_integration.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "31c3ca0bd2ca4795603395dfa483a9a1a234d0ea8a6f0027305fe626f5b06849",
+      "count": 1
+    },
+    {
       "rule_id": "call-without-context",
       "path": "body_integration_boundaries_test.go",
       "message_key": "call-without-context",
@@ -247,6 +254,20 @@
       "count": 1
     },
     {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "digest.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "21feb2dc8d92809c1824535c85a0d226e9f86d8da94c38eb69df579dcaeb7639",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "digest_preference.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "28e4262062d555cced8825fa4fd6831851a39c08861c1b2000099fedf7a1d2dd",
+      "count": 1
+    },
+    {
       "rule_id": "call-without-context",
       "path": "example_test.go",
       "message_key": "call-without-context",
@@ -433,6 +454,13 @@
       "path": "hardening_fuzz_test.go",
       "message_key": "unwrapped-error",
       "source_fingerprint": "eea15455871394bda60a80745f126e840647dd0e708ab813b1052f98be7b4e6a",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "http_integration.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "482961e567d9bb4f7154b95083a4c4d95ebfc8f44318355667c77f9acda87cd1",
       "count": 1
     },
     {
@@ -1423,6 +1451,13 @@
       "count": 1
     },
     {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "replay.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "8a4e2bee7c662f15f81c653176cf465cf2b1a2f7a8744bc8b897ecb58bfea806",
+      "count": 1
+    },
+    {
       "rule_id": "call-without-context",
       "path": "rfc_examples_test.go",
       "message_key": "call-without-context",
@@ -1455,6 +1490,20 @@
       "path": "rfc_examples_test.go",
       "message_key": "nil-field-access",
       "source_fingerprint": "33391bb015af91c3de5a4cad780c02cfe52fa435929ef338dc56d3610e1af0d7",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "signature_fields.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "9a5be4cc61f56bbe2b14726c756ada12111b6b99a51e01332768b0340f9417cb",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "signature_fields.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "de438407504c9cc69b15ea26b7dc4bf4979d1d2760269d014e9e267e2f4ab755",
       "count": 1
     },
     {
