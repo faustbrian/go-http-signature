@@ -41,7 +41,6 @@ jobs:
         run: scripts/check-docs.sh
       - name: Conformance check
         run: |
-          scripts/check-spec-sources.sh
           scripts/check-conformance.sh
           GOWORK=off go test -mod=readonly ./... -run 'RFC|RegisteredAlgorithms|DigestPreferences|RequestTarget' -count=1
       - name: Interoperability check

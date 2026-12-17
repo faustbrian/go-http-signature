@@ -35,8 +35,8 @@ behavior.
 
 ## Authoritative source inventory
 
-The CI conformance check validates the byte identity of the
-three RFC texts, all three RFC Editor errata searches, the IANA XML registries,
+`scripts/check-spec-sources.sh` (run on demand, not in CI) validates the byte
+identity of the three RFC texts, all three RFC Editor errata searches, the IANA XML registries,
 Structured Fields corpus snapshot, and the NIST CAVP ECDSA corpus. It also
 compares the following machine-readable inventories in `sources.lock.json`
 against the fetched sources:

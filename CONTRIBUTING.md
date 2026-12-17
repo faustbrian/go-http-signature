@@ -56,14 +56,20 @@ against the pull request's base.
 CI also runs the supplemental checks (replay race count 100, deterministic
 sign/expiry count 1000, fault refusals and verifier lifecycle race count 20),
 `scripts/check-clean-consumer.sh`, `scripts/check-docs.sh`, the conformance
-check (`scripts/check-spec-sources.sh`, which fetches and digest-checks the
-authoritative sources, `scripts/check-conformance.sh` and the RFC tests), the
+check (`scripts/check-conformance.sh` and the RFC tests), the
 interoperability check (`scripts/check-interoperability.sh`, which fetches the
 pinned peer revisions) and a 10000-execution fuzz smoke for each fuzz target.
 Signature/base/digest/parser, body/transport, cryptographic, replay, resolver
 and redaction changes retain their affected refusal and conformance
 assertions. Public API changes retain compatibility and directly affected
 public consumers.
+
+CI does not fetch the authoritative sources. Run
+`scripts/check-spec-sources.sh` when reviewing a source or lock change: it
+downloads the RFC texts, errata records, IANA registries and corpora named in
+`spec/sources.lock.json` and fails when any SHA-256 digest or recorded
+inventory differs. A difference needs a reviewed lock refresh before behavior
+changes.
 
 Select one target for longer active exploration:
 
