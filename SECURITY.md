@@ -21,8 +21,8 @@ redaction, deployment time synchronization, and incident response.
 The versioned [repository threat model](docs/security-threat-model.md)
 records the module's assets, trust boundaries, and conditional residual risks.
 
-Run `make check` for module integrity, vulnerability scanning, and the source
-audit.
+Run `scripts/check.sh` for module integrity, vulnerability scanning, and
+static analysis.
 
 A cryptographically valid signature is not proof that the signer is authorized
 for the requested operation. Digest fields alone do not prevent malicious
