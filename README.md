@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-http-signature/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-http-signature/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-http-signature/actions/workflows/ci.yml)
-[![Mutation](https://img.shields.io/badge/mutation-local_and_scheduled-blue)](CONTRIBUTING.md#verification)
 [![Documentation](https://img.shields.io/badge/docs-structural_checks_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-http-signature.svg)](https://pkg.go.dev/github.com/faustbrian/go-http-signature)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-http-signature?sort=semver)](https://github.com/faustbrian/go-http-signature/releases)
@@ -120,19 +119,13 @@ The [Go API reference](https://pkg.go.dev/github.com/faustbrian/go-http-signatur
 and [compiler-checked examples](example_test.go) document the public packages.
 Use the [support guide](SUPPORT.md) for questions and defect reports, and the
 [security policy](SECURITY.md) for private vulnerability reporting.
-Shared construction, ownership, lifecycle, and package-selection conventions
-are documented in the versioned
-[Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [protocols-and-descriptions package
-guidance](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
 
 ## Development
 
 Use standalone `GOWORK=off go test ./...` for deterministic tests and fuzz seeds.
-`make check` and `make ci` use bounded local checks with the pinned public
-verifier; `make check-full` retains full assurance. See
-[contributor verification](CONTRIBUTING.md#verification) for active fuzzing,
-optional local mutation and relevant replay, lifecycle and corpus qualification.
+Run `scripts/check.sh` for the same checks CI runs. See
+[contributor verification](CONTRIBUTING.md#verification) for active fuzzing and
+the replay, lifecycle, conformance and corpus checks CI also runs.
 
 ## License
 
